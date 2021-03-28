@@ -1,3 +1,3 @@
 | Week #   |      Task     |  Time |
 |----------|:-------------:|------:|
-|    1     | Wikidata |  2h |
+|    1     | Research - Wikidata |  2h |
