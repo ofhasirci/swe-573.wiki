@@ -1,1 +1,3 @@
-Welcome to the swe-573 wiki!
+Course Gitlab page:
+
+https://gitlab.com/uskudarli/swe573-spring2021
