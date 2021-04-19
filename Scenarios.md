@@ -22,5 +22,15 @@ David Guetta:
 - User should be able select clustered articles
 
 # Mockups
+## Register/Log-in
+
 ![register_login](https://github.com/ofhasirci/swe-573/blob/main/images/mockups/one_result_page.png)
+
+## Search
+
+![search](https://github.com/ofhasirci/swe-573/blob/main/images/mockups/scenario1.png)
+
+## Result
+
+![result](https://github.com/ofhasirci/swe-573/blob/main/images/mockups/scenario2.png)
 
