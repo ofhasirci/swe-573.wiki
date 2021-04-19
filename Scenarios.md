@@ -20,3 +20,7 @@ David Guetta:
 - System should be able provide infographics about co-occured concepts
 - System should be able to cluster articles on a semantic distinction
 - User should be able select clustered articles
+
+# Mockups
+![register_login](https://github.com/ofhasirci/swe-573/blob/main/images/mockups/one_result_page.png)
+
