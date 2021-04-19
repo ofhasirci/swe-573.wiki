@@ -16,7 +16,7 @@ This system designed for people who either experts and non-experts on medical ar
 
 **Cluster:** It is an object that result after analyzing the search query
 
-**Annotation:** It is an object every user create, save and delete on a article
+**Tag:** It is an object every user create, save and delete on a article
 
 **TagMe:** Is a powerful tool that identifies on-the-fly meaningful substrings (called "spots") in an unstructured text and link each of them to a 
 pertinent Wikipedia page in an efficient and effective way.
@@ -59,21 +59,25 @@ This section illustrates the functional requirements of the system to be develop
 
 5.1.2.9. A user should be able to save or delete selected article.
 
-### 5.1.3. Annotation Module
-5.1.3.1. A user should be able create, save and delete an annotation on an article.
+### 5.1.3. Tag Module
+5.1.3.1. A user should be able to create, save and delete a tag on an article.
 
-5.1.3.2. A user should be able to view annotations on an article.
+5.1.3.2. A user should be able to use media links as tags.
 
-5.1.3.3. A user should be able to view list of annotations on the system.
+5.1.3.3. A user should be able to view tags on an article.
+
+5.1.3.4. A user should be able to view list of tags on the system.
 
 ## 5.2. Non-Functional Requirements
 
 ### 5.2.1. Performance
 5.2.1.1. The system should have a flexible structure to scale up with the number of reports and users.
+
 5.2.1.2. The system should perform the tasks as fast as possible.
 
 ### 5.2.2. Reliability
 5.2.2.1. The system should be able to produce what is required.
+
 5.2.2.2. The system should be able to reproduce the same numeric results when it is run on the same with same parameters multiple times.
 
 ### 5.2.3. Availability
@@ -81,8 +85,10 @@ This section illustrates the functional requirements of the system to be develop
 
 ### 5.2.4. Usability
 5.2.4.1. The system should have easy, clean, intuitive, and informative user interface.
+
 5.2.4.2. They system should have smooth user experience.
 
 ### 5.2.5. Data Source and Helper
 5.2.5.1. The system should use PubMed as data source.
+
 5.2.5.1. The system should use WikiData and TagMe as helper source for processing
