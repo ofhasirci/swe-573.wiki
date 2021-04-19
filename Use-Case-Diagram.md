@@ -1,0 +1,1 @@
+![usecase](https://github.com/ofhasirci/swe-573/blob/main/images/sequence_diagram/Usecase.png)
