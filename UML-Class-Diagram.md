@@ -1,0 +1,1 @@
+![class diagram](https://github.com/ofhasirci/swe-573/blob/main/images/UML%20class%20diagram.svg)
