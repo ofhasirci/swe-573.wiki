@@ -1,1 +1,1 @@
-[Project Presentation](files/project-presentation.pdf "Project Presentation PDF")
+[Gannt Chart](https://github.com/ofhasirci/swe-573/blob/main/images/gannt/SWE573%2020-04-2021.pdf "Gannt diagram")
